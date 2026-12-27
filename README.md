@@ -409,6 +409,14 @@ cut, marked `~`. The 3MF says each in full as metadata of its own (`flo2:engine`
 `flo2:revision`, `flo2:metal`, `flo2:material`, `flo2:process`, `flo2:process_assumed`, `flo2:shrinkage`,
 `flo2:units`, `flo2:check_report`), beside its Title, Application and Description.
 
+## The helper standard
+
+[What a program may expect of a helper](https://github.com/flo2-connector/modules/blob/main/docs/helper-standard.md),
+version 1, says what any program that calls a helper may rely on: how it is called and names its version, what an
+answer keeps, and what a kept result carries. flo2-cad 0.4.5 was read against it on 2026-12-27 with a plain band
+(started, refused for a thin wall, mended, exported) and differs in one point: neither the answer nor the check report
+gives the 3MF's sha256 (section 2, point 3). The report gives the STL's.
+
 ## Measurements
 
 These were measured 2026-10-03 on Node 24.21.0 against the shipped server (`dist/main.js`) over stdio MCP. The
